@@ -1,0 +1,4 @@
+*.zip
+*.env
+settings*.json
+__pycache__/
