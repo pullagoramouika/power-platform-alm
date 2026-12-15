@@ -1,20 +1,26 @@
 # Power Platform ALM
 
-Validate a release manifest and take a solution from development to a test environment. The local gate evaluates supplied metadata only. It never authenticates or deploys.
+**Power Apps · Solutions · Environment variables · Power Platform Pipelines**
 
-**[Start the step-by-step lab](LEARNING.md)** · [Example data](sample.json) · [Tests](test_app.py) · [Portfolio](https://github.com/pullagoramouika/pullagoramouika/blob/main/PROJECTS.md)
+Move a canvas app and cloud flow from development to Test using Power Platform Pipelines. Track the version and verify the target connection.
 
-## How it works
+[Start the guided build](LEARNING.md) · [Acceptance tests](guide/10-testing-and-validation.md) · [All five projects](https://github.com/pullagoramouika/pullagoramouika/blob/main/PROJECTS.md)
 
-Unmanaged development solution → Managed export → Release checks → Test import → Approval
+## What you need
 
-## Run locally
+Use two Dataverse environments, an eligible managed target and access to an administrator-configured Power Platform pipeline. These are build instructions and starter materials. Create and validate the components in your own sandbox. No tenant deployment or packaged solution is included.
 
-Use Python 3.10 or later from the repository folder. No packages or Microsoft credentials are needed.
+## Build sequence
 
-```sh
-python app.py
-python -m unittest -v
-```
-
-The [reference implementation](app.py) processes each JSON example independently. Test expectations cover 6 status outcomes. The Microsoft build is a guided lab. No deployed tenant or exported solution is included.
+- [ ] [1. Project overview](guide/01-project-overview.md)
+- [ ] [2. Release requirements](guide/02-release-requirements.md)
+- [ ] [3. Environment setup](guide/03-environment-setup.md)
+- [ ] [4. Solution components](guide/04-solution-components.md)
+- [ ] [5. Canvas smoke test](guide/05-canvas-smoke-test.md)
+- [ ] [6. Environment variables](guide/06-environment-variables.md)
+- [ ] [7. Connection references and flow](guide/07-connection-references-and-flow.md)
+- [ ] [8. Pipeline permissions](guide/08-pipeline-permissions.md)
+- [ ] [9. Preflight and recovery](guide/09-preflight-and-recovery.md)
+- [ ] [10. Testing and validation](guide/10-testing-and-validation.md)
+- [ ] [11. Deploy to Test](guide/11-deploy-to-test.md)
+- [ ] [12. Interview questions](guide/12-interview-questions.md)
